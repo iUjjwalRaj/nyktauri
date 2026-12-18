@@ -31,7 +31,7 @@ async function fetch(request, env) {
         "Referrer-Policy": "no-referrer",
         "Cache-Control": "no-cache",
         "Content-Security-Policy":
-          "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'",
+          "default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'",
       },
     });
   }
